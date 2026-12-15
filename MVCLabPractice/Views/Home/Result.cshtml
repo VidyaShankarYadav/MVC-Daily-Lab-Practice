@@ -1,0 +1,24 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Result</title>
+</head>
+<body>
+    @{ 
+        int TotalMarks = ViewBag.sub1 + ViewBag.sub2 + ViewBag.sub3;
+        
+        <span>Total Marks: @TotalMarks</span><br/>
+        if (TotalMarks > 150)
+            {
+               <span>Result: </span> @("pass")
+            }
+        else
+            {
+        <span>Result: </span>@("Fail")
+            }
+    }
+
+</body>
+</html>

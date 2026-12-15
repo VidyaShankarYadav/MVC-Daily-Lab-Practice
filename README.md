@@ -4,9 +4,11 @@ A beginner-friendly ASP.NET MVC 5 lab project for practicing controller actions,
 
 ## Features
 
-- Demonstrates `ViewData` with a message and student details
-- Demonstrates `ViewBag` with a message and employee details
-- Displays a list of fruits from a controller collection
+- Demonstrates `ViewData` and `ViewBag` with messages and record details
+- Displays fruit and city collections in Razor views
+- Demonstrates arithmetic calculations in a Razor view
+- Calculates total marks and pass/fail status
+- Shows `ViewData` and `ViewBag` used together
 - Uses conventional ASP.NET MVC routing
 
 ## Available Pages
@@ -18,6 +20,12 @@ A beginner-friendly ASP.NET MVC 5 lab project for practicing controller actions,
 | Student | `/Home/Student` | Student values using `ViewData` |
 | Employee | `/Home/Employee` | Employee values using `ViewBag` |
 | Fruit list | `/Home/Display` | Passing a `List<string>` through `ViewBag` |
+| Fruit list with ViewData | `/Home/Display2` | Passing a `List<string>` through `ViewData` |
+| City list | `/Home/DisplayCity` | Rendering `ViewData` in a separately named view |
+| Calculator | `/Home/Calculator` | Sum, difference, product, and division in Razor |
+| Result | `/Home/Result` | Total marks and pass/fail logic in Razor |
+| Combined values | `/Home/Display4` | Using `ViewData` and `ViewBag` together |
+| Mixed values | `/Home/Display5` | Combining `ViewData` and `ViewBag` in a view |
 
 The default route points to `Home/Index`, but this project does not currently contain an `Index` action. Open one of the URLs above or update `RouteConfig.cs` to choose a different default action.
 
@@ -50,9 +58,16 @@ For example:
 
 ```text
 http://localhost:58968/Home/Index1
+http://localhost:58968/Home/Index2
 http://localhost:58968/Home/Student
 http://localhost:58968/Home/Employee
 http://localhost:58968/Home/Display
+http://localhost:58968/Home/Display2
+http://localhost:58968/Home/DisplayCity
+http://localhost:58968/Home/Calculator
+http://localhost:58968/Home/Result
+http://localhost:58968/Home/Display4
+http://localhost:58968/Home/Display5
 ```
 
 The IIS Express port is configured in `MVCLabPractice/MVCLabPractice.csproj` and may differ in another Visual Studio environment.
@@ -71,7 +86,13 @@ MVCLabPractice/
 │       ├── Index2.cshtml
 │       ├── Student.cshtml
 │       ├── Employee.cshtml
-│       └── Display.cshtml
+│       ├── Display.cshtml
+│       ├── Display2.cshtml
+│       ├── Display3.cshtml
+│       ├── Display4.cshtml
+│       ├── Display5.cshtml
+│       ├── Calculator.cshtml
+│       └── Result.cshtml
 ├── Global.asax
 ├── Web.config
 └── packages.config
@@ -84,3 +105,5 @@ MVCLabPractice/
 - **ViewData:** stores key/value data shared with a view
 - **ViewBag:** provides dynamic access to view data
 - **Routing:** maps URLs to controller actions
+- **Razor calculations:** performs arithmetic and conditional rendering in views
+- **Collections:** passes `List<string>` data from a controller to a view

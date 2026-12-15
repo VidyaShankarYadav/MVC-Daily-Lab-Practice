@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Calculator</title>
+</head>
+<body>
+    
+       @{ 
+           <h1>two numbers are : @ViewBag.a and @ViewBag.b</h1>
+           <span>The sum of two number is: </span>
+           int sum = ViewBag.a + ViewBag.b;
+           @sum
+           <br/>
+           <span>The difference of two number is: </span>
+           int sub = ViewBag.a - ViewBag.b;
+           @sub
+           <br/>
+           <span>The prod of two number is: </span>
+           int prod = ViewBag.a * ViewBag.b;
+           @prod
+           <br/>
+           <span>The sum of two number is: </span>
+           int div = ViewBag.a / ViewBag.b;
+           @div
+           <br/>
+           
+       }
+
+
+</body>
+</html>

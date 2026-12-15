@@ -107,6 +107,12 @@
     <Content Include="Views\Home\Student.cshtml" />
     <Content Include="Views\Home\Employee.cshtml" />
     <Content Include="Views\Home\Display.cshtml" />
+    <Content Include="Views\Home\Display2.cshtml" />
+    <Content Include="Views\Home\Display3.cshtml" />
+    <Content Include="Views\Home\Calculator.cshtml" />
+    <Content Include="Views\Home\Result.cshtml" />
+    <Content Include="Views\Home\Display4.cshtml" />
+    <Content Include="Views\Home\Display5.cshtml" />
     <None Include="Web.Debug.config">
       <DependentUpon>Web.config</DependentUpon>
     </None>

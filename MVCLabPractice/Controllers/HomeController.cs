@@ -36,5 +36,44 @@ namespace MVCLabPractice.Controllers
             ViewBag.Fruit = Fruit;
             return View();
         }
+        public ViewResult Display2()
+        {
+            List<string> Fruits = new List<string> { "mango", "orange", "banana", "apple", "guava", "pineapple" };
+            ViewData["Fruits"] = Fruits;
+            return View();
+
+        }
+        public ViewResult DisplayCity()
+        {
+            List<string> city = new List<string> { "hyderabad","bhopal","banglore","varanasi","lucknow"};
+            ViewData["city"] = city;
+            return View("~/Views/Home/Display3.cshtml");
+            //return View("Display3");
+        }
+        public ViewResult Calculator()
+        {
+            ViewBag.a = 10;
+            ViewBag.b = 20;
+            return View();
+        }
+        public ViewResult Result()
+        {
+            ViewBag.sub1 = 10;
+            ViewBag.sub2 = 50;
+            ViewBag.sub3 = 80;
+            return View();
+        }
+        public ViewResult Display4()
+        {
+            ViewData["title"] = "usig view data";
+            ViewBag.Descriptions = "using view bag";
+            return View();
+        }
+        public ViewResult Display5()
+        {
+            ViewData["city"] = "Hyderabad";
+            ViewBag.Name = "Naresh IT";
+            return View();
+        }
     }
 }
