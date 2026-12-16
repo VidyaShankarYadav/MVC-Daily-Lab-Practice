@@ -75,5 +75,14 @@ namespace MVCLabPractice.Controllers
             ViewBag.Name = "Naresh IT";
             return View();
         }
+        public ViewResult Demo()
+        {
+            ViewData["Name"] = "Aman";
+            ViewBag.Name = "vsyadav";
+            //int a = (int)ViewData["age"];
+            ViewBag.message = "hello" + "message";
+            ViewBag.Colors = new string[] { "Red", "Green", "Blue" };
+            return View();
+        }
     }
 }
