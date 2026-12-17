@@ -1,0 +1,16 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Index2</title>
+</head>
+<body>
+    @{ TempData.Keep();}
+
+    <h1>ID by viewdata index2: @TempData["id"]</h1>
+    <h1>ID by view bag: @ViewBag.name</h1>
+    <h1>ID by temp data: @TempData["Price"]</h1>
+    <a href="/Home/Index3">index3</a>
+</body>
+</html>

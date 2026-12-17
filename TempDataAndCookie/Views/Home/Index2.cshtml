@@ -6,8 +6,9 @@
     <title>Index2</title>
 </head>
 <body>
-    <h1>ID by viewdata index2: @ViewData["id"]</h1>
+    <h1>ID by viewdata index2: @TempData.Peek("id")</h1>
     <h1>ID by view bag: @ViewBag.name</h1>
-    <h1>ID by temp data: @TempData["Price"]</h1>
+    <h1>ID by temp data: @TempData.Peek("Price")</h1>
+    <a href="/Home/Index3">index3</a>
 </body>
 </html>

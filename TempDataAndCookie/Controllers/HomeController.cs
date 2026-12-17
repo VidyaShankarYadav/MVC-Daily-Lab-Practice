@@ -5,9 +5,10 @@ namespace TempDataAndCookie.Controllers
     public class HomeController : Controller
     {
         // GET: Home
+        #region TEMPDATA
         public RedirectToRouteResult Index1(int? id, string name, double? price)
         {
-            ViewData["Id"] = id;
+            TempData["Id"] = id;
             ViewBag.Name = name;
             TempData["Price"] = price;
             return RedirectToAction("Index2");
@@ -16,15 +17,18 @@ namespace TempDataAndCookie.Controllers
         {
             return View();
         }
-        public ViewResult Create(int? id, string name)
+        #endregion
+
+
+        public RedirectToRouteResult Index3(int? id, string name, double? price)
         {
-            TempData["id"] = id;
-            TempData["name"] = name;
-            return View();
+            TempData["Id"] = id;
+            ViewBag.Name = name;
+            TempData["Price"] = price;
+            return RedirectToAction("Index1","Test");
         }
-        public ViewResult Index()
-        {
-            return View();
-        }
+       
+
+
     }
 }

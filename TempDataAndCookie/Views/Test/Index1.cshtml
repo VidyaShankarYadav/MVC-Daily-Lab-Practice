@@ -1,9 +1,4 @@
-﻿
-@{
-    Layout = null;
-}
-
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 
 <html>
 <head>
@@ -11,8 +6,10 @@
     <title>Index1</title>
 </head>
 <body>
-    <h1>ID by viewdata: @ViewData["id"]</h1>
+
+    <h1>ID by viewdata index2: @TempData.Peek("id")</h1>
     <h1>ID by view bag: @ViewBag.name</h1>
-    <h1>ID by temp data: @TempData["Price"]</h1>
+    <h1>ID by temp data: @TempData.Peek("Price")</h1>
+
 </body>
 </html>
