@@ -1,4 +1,6 @@
-﻿using System.Web.Mvc;
+﻿using System;
+using System.Web;
+using System.Web.Mvc;
 
 namespace TempDataAndCookie.Controllers
 {
@@ -17,9 +19,6 @@ namespace TempDataAndCookie.Controllers
         {
             return View();
         }
-        #endregion
-
-
         public RedirectToRouteResult Index3(int? id, string name, double? price)
         {
             TempData["Id"] = id;
@@ -27,8 +26,38 @@ namespace TempDataAndCookie.Controllers
             TempData["Price"] = price;
             return RedirectToAction("Index1","Test");
         }
-       
+        #endregion
+
+        #region COOKIES
+        public string Index4(int? id, string name, double? price)
+        {
+            HttpCookie cookie = new HttpCookie("LoginCookies");
+            cookie["id"] = id.ToString();
+            cookie["name"] = name;
+            cookie["price"] = price.ToString();
+            cookie.Expires = DateTime.Now.AddDays(3);
+            Response.Cookies.Add(cookie);
+            return "coookie added";
+        }
+        public ViewResult Index5()
+        {
+            return View();
+        }
+        public string Index6(int? id, string name, double? price)
+        {
+            HttpCookie cookie = new HttpCookie("ProductCookie"); cookie["Id"] = id.ToString();
+            cookie["Name"] = name;
+            cookie["Price"] = price.ToString();
+            //cookie.Expires = DateTime.Now.AddDays(3);
+            Response.Cookies.Add(cookie);
+            return "Cookie stored on client machine.";
+        }
+        public ViewResult Index7()
+        {
+            return View();
+        }
 
 
+        #endregion
     }
 }
